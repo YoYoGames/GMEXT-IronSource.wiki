@@ -101,7 +101,7 @@ Triggered when the function call succeeds
 |type|[string](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The value `"ironsource_offerwall_credited"`|
 |credits|[real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of credits the user has earned.|
 |total_credits|[real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The total number of credits ever earned by the user.|
-|total_credits_flag|[boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|In some cases, IronSource won’t be able to provide the exact amount of credits since the last event. In this case the `credits` will be equal to the `total_credits`, and this flag will be `true`.|
+|total_credits_flag|[boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|In some cases, IronSource wonâ€™t be able to provide the exact amount of credits since the last event. In this case the `credits` will be equal to the `total_credits`, and this flag will be `true`.|
 
 <br>
 
