@@ -4,7 +4,7 @@
 
 This extension allows you to monetise your application by displaying advertisements, interstitials and rewarded video from IronSource.
 
-# Modules
+## Modules
 
 There are a great number of different functions related to the IronSource API. We've split them up into the following sections to make it easier to navigate:
 
