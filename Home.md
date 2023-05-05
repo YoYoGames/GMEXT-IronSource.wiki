@@ -2,15 +2,11 @@
 
 # **Home**
 
-This extension allows you to monetise your application by displaying advertisements, interstitials and rewarded video from IronSource.
+This extension allows you to monetise your application by displaying advertisements, interstitials and rewarded video from ironSource.
 
-# Guides
+## Modules
 
-This section doesn't have a description, yet.
-
-# Modules
-
-There are a great number of different functions related to the IronSource API. We've split them up into the following sections to make it easier to navigate:
+There are a great number of different functions related to the ironSource API. We've split them up into the following sections to make it easier to navigate:
 
 * [General](general)
 * [Banner](banner)

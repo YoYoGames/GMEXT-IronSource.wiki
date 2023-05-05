@@ -2,7 +2,7 @@
 
 # **Banner**
 
-This is module contains all functions that handle managing banner ads.
+This module contains all functions that handle managing banner ads.
 
 ## Functions
 
@@ -31,7 +31,7 @@ This module includes a set of predefined constants that can be utilized for vari
 
 # ironsource_banner_init
 
-This function initializes the IronSource SDK for the Banner ad unit.
+This function initialises the ironSource SDK for the Banner ad unit.
 
 This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
 
@@ -69,7 +69,7 @@ This function operates asynchronously, which means that it does not immediately 
 
 # ironsource_banner_create
 
-Creates and displays a banner ad with the specified placement, size, and position.
+Creates and displays a banner ad with the specified placement, size and position.
 
 This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
 
@@ -99,7 +99,7 @@ This function operates asynchronously, which means that it does not immediately 
 
 > [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm)
 
-If the banner loaded successfuly:
+If the banner loaded successfully:
 
 |Key|Type|Description|
 |----|----|----|
@@ -168,7 +168,7 @@ Moves the banner ad to the top or bottom of the screen based on the input value.
 
 |Argument|Type|Description|
 |----|----|----|
-|bottom|[boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The position of the banner ad (false: top, true: bottom).|
+|bottom|[boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The position of the banner ad (`false`: top, `true`: bottom).|
 
 <br>
 
@@ -327,8 +327,8 @@ These constants are referenced by the following functions:
 |Member|Description|
 |----|----|
 |`Ironsource_BannerSize_Banner`|Represents the size of a normal banner.|
-|`Ironsource_BannerSize_Large`|Represents a banner of normal size.|
+|`Ironsource_BannerSize_Large`|Represents a banner of a large size.|
 |`Ironsource_BannerSize_Rectangle`|Represents a rectangular banner.|
-|`Ironsource_BannerSize_Smart`|Represents dynamically sized banner that adapts to the mobile screen.|
+|`Ironsource_BannerSize_Smart`|Represents a dynamically sized banner that adapts to the mobile screen.|
 
 <br>

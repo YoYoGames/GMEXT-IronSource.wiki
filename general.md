@@ -19,7 +19,7 @@ This module offers a collection of functions designed to address specific tasks 
 
 # ironsource_init
 
-This function initializes the IronSource SDK with the app key. This app key should be provided through the extensions panel.
+This function initialises the ironSource SDK with the app key. This app key should be provided through the extensions panel.
 
 <br>
 
@@ -45,7 +45,7 @@ This function initializes the IronSource SDK with the app key. This app key shou
 
 # ironsource_validate_integration
 
-This function validates the IronSource integration. It helps to ensure that the SDK is properly integrated into the app.
+This function validates the ironSource integration. It helps to ensure that the SDK is properly integrated into the app.
 
 <br>
 

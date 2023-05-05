@@ -2,7 +2,7 @@
 
 # **Offerwall**
 
-This is module contains all functions that handle managing offewall ads.
+This module contains all functions that handle managing offerwall ads.
 
 ## Functions
 
@@ -21,7 +21,7 @@ This module offers a collection of functions designed to address specific tasks 
 
 # ironsource_offerwall_init
 
-This function initializes the IronSource SDK for the Offerwall ad unit.
+This function initialises the ironSource SDK for the Offerwall ad unit.
 
 This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
 
@@ -58,7 +58,7 @@ Triggered when there is a change in the Offerwall availability status.
 |Key|Type|Description|
 |----|----|----|
 |type|[string](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The value `"ironsource_offerwall_availability_changed"`|
-|available|[boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The value will change to `true` when Offerwall are available.<br>You can then show the offerwall by calling [ironsource_offerwall_show](offerwall#ironsource_offerwall_show).|
+|available|[boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The value will change to `true` when Offerwall is available.<br>You can then show the offerwall by calling [ironsource_offerwall_show](offerwall#ironsource_offerwall_show).|
 
 <br>
 
@@ -70,7 +70,7 @@ Triggered when there is a change in the Offerwall availability status.
 
 # ironsource_offerwall_get_credits
 
-Call this function to check if the Steam API was correctly initialized.
+Call this function to check if the Steam API was correctly initialised.
 
 This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
 
@@ -101,7 +101,7 @@ Triggered when the function call succeeds
 |type|[string](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The value `"ironsource_offerwall_credited"`|
 |credits|[real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of credits the user has earned.|
 |total_credits|[real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The total number of credits ever earned by the user.|
-|total_credits_flag|[boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|In some cases, IronSource won’t be able to provide the exact amount of credits since the last event. In this case the `credits` will be equal to the `total_credits`, and this flag will be `true`.|
+|total_credits_flag|[boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|In some cases, ironSource won’t be able to provide the exact number of credits since the last event. In this case the `credits` will be equal to the `total_credits`, and this flag will be `true`.|
 
 <br>
 
@@ -178,7 +178,7 @@ Triggered when the user is about to return to the application after closing the 
 
 # ironsource_offerwall_set_client_side_callbacks
 
-Call this function to check if the Steam API was correctly initialized.
+Call this function to check if the Steam API was correctly initialised.
 
 <br>
 

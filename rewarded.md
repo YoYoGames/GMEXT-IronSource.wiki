@@ -2,7 +2,7 @@
 
 # **Rewarded Video**
 
-This is module contains all functions that handle managing rewarded video ads.
+This module contains all functions that handle managing rewarded video ads.
 
 ## Functions
 
@@ -21,7 +21,7 @@ This module offers a collection of functions designed to address specific tasks 
 
 # ironsource_rewarded_video_init
 
-This function initializes the IronSource SDK for the Rewarded Video ad unit.
+This function initialises the ironSource SDK for the Rewarded Video ad unit.
 
 This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
 
@@ -70,7 +70,7 @@ If the rewarded video availability changes:
 
 <br>
 
-If the banner loaded successfuly:
+If the banner loaded successfully:
 
 |Key|Type|Description|
 |----|----|----|
@@ -115,7 +115,7 @@ This function operates asynchronously, which means that it does not immediately 
 
 > [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm)
 
-Triggered when the Rewarded Video ad view has opened. Your game will loose focus
+Triggered when the Rewarded Video ad view has opened. Your game will lose focus.
 
 |Key|Type|Description|
 |----|----|----|
@@ -131,7 +131,7 @@ Triggered when the Rewarded Video ad view is about to be closed. Your game will 
 
 <br>
 
-Triggered when the video ad starts playing
+Triggered when the video ad starts playing.
 
 |Key|Type|Description|
 |----|----|----|
@@ -139,7 +139,7 @@ Triggered when the video ad starts playing
 
 <br>
 
-Triggered when the video ad ends playing
+Triggered when the video ad ends playing.
 
 |Key|Type|Description|
 |----|----|----|
@@ -147,7 +147,7 @@ Triggered when the video ad ends playing
 
 <br>
 
-Triggered when the user completed to watch the video, and should be rewarded.
+Triggered when the user finished watching the video and should be rewarded.
 
 |Key|Type|Description|
 |----|----|----|
@@ -157,7 +157,7 @@ Triggered when the user completed to watch the video, and should be rewarded.
 
 <br>
 
-Triggered when the rewarded video ad was failed to show
+Triggered when the rewarded video ad failed to show.
 
 |Key|Type|Description|
 |----|----|----|
@@ -165,7 +165,7 @@ Triggered when the rewarded video ad was failed to show
 
 <br>
 
-Triggered when the video ad was clicked. This callback is not supported by all networks, and we recommend using it only if it's supported by all networks you included in your build
+Triggered when the video ad was clicked. This callback is not supported by all networks, and we recommend using it only if it's supported by all networks you included in your build.
 
 |Key|Type|Description|
 |----|----|----|

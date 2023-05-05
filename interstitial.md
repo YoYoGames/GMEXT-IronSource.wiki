@@ -2,7 +2,7 @@
 
 # **Interstitial**
 
-This is module contains all functions that handle managing interstitial ads.
+This module contains all functions that handle managing interstitial ads.
 
 ## Functions
 
@@ -22,7 +22,7 @@ This module offers a collection of functions designed to address specific tasks 
 
 # ironsource_interstitial_init
 
-This function initializes the IronSource SDK for the Interstitial ad unit.
+This function initialises the ironSource SDK for the Interstitial ad unit.
 
 This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
 
@@ -84,7 +84,7 @@ This function operates asynchronously, which means that it does not immediately 
 
 > [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm)
 
-If the interstitial loaded successfuly:
+If the interstitial loaded successfully:
 
 |Key|Type|Description|
 |----|----|----|
@@ -167,7 +167,7 @@ This function operates asynchronously, which means that it does not immediately 
 
 > [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm)
 
-If the interstitial showed successfuly:
+If the interstitial showed successfully:
 
 |Key|Type|Description|
 |----|----|----|
