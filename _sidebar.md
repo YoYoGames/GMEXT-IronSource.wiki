@@ -1,4 +1,4 @@
-* ### [ironSource Extensions](home)
+* ### [ironSource Extension](home)
 * ### [Modules](#)
   * ### [General](general)
   * ### [Banner](banner)
