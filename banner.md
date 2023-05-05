@@ -47,7 +47,7 @@ This function operates asynchronously, which means that it does not immediately 
 
 **Returns:**
 
-> [undefined](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> N/A
 
 <br>
 
@@ -91,7 +91,7 @@ This function operates asynchronously, which means that it does not immediately 
 
 **Returns:**
 
-> [undefined](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> N/A
 
 <br>
 
@@ -174,7 +174,7 @@ Moves the banner ad to the top or bottom of the screen based on the input value.
 
 **Returns:**
 
-> [undefined](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> N/A
 
 <br>
 
@@ -200,7 +200,7 @@ Makes the banner ad visible if it exists.
 
 **Returns:**
 
-> [undefined](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> N/A
 
 <br>
 
@@ -226,7 +226,7 @@ Hides the banner ad if it exists.
 
 **Returns:**
 
-> [undefined](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> N/A
 
 <br>
 
@@ -252,7 +252,7 @@ Removes and destroys the banner ad and its layout if they exist.
 
 **Returns:**
 
-> [undefined](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> N/A
 
 <br>
 

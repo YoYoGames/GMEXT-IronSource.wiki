@@ -38,7 +38,7 @@ This function operates asynchronously, which means that it does not immediately 
 
 **Returns:**
 
-> [undefined](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> N/A
 
 <br>
 
@@ -76,7 +76,7 @@ This function operates asynchronously, which means that it does not immediately 
 
 **Returns:**
 
-> [undefined](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> N/A
 
 <br>
 
@@ -159,7 +159,7 @@ This function operates asynchronously, which means that it does not immediately 
 
 **Returns:**
 
-> [undefined](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> N/A
 
 <br>
 

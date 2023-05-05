@@ -33,7 +33,7 @@ This function initialises the ironSource SDK with the app key. This app key shou
 
 **Returns:**
 
-> [undefined](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> N/A
 
 <br>
 
@@ -59,7 +59,7 @@ This function validates the ironSource integration. It helps to ensure that the 
 
 **Returns:**
 
-> [undefined](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> N/A
 
 <br>
 

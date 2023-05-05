@@ -37,7 +37,7 @@ This function operates asynchronously, which means that it does not immediately 
 
 **Returns:**
 
-> [undefined](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> N/A
 
 <br>
 
@@ -86,7 +86,7 @@ This function operates asynchronously, which means that it does not immediately 
 
 **Returns:**
 
-> [undefined](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> N/A
 
 <br>
 
@@ -137,7 +137,7 @@ This function operates asynchronously, which means that it does not immediately 
 
 **Returns:**
 
-> [undefined](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> N/A
 
 <br>
 
@@ -192,7 +192,7 @@ Call this function to check if the Steam API was correctly initialised.
 
 **Returns:**
 
-> [undefined](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> N/A
 
 <br>
 
