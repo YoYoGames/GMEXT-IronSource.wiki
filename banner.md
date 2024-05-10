@@ -33,13 +33,13 @@ This module includes a set of predefined constants that can be utilized for vari
 
 This function initialises the ironSource SDK for the Banner ad unit.
 
-This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
+This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
 
 <br>
 
 **Syntax:**
 
-> ```
+> ```gml
 > ironsource_banner_init()
 > ```
 
@@ -53,11 +53,11 @@ This function operates asynchronously, which means that it does not immediately 
 
 **Triggers:**
 
-> [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm)
+> [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm)
 
 |Key|Type|Description|
 |----|----|----|
-|type|[string](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The value `"ironsource_banner_init"`|
+|type|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The value `"ironsource_banner_init"`|
 
 <br>
 
@@ -71,21 +71,21 @@ This function operates asynchronously, which means that it does not immediately 
 
 Creates and displays a banner ad with the specified placement, size and position.
 
-This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
+This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
 
 <br>
 
 **Syntax:**
 
-> ```
+> ```gml
 > ironsource_banner_create(placement_name, size, bottom)
 > ```
 
 |Argument|Type|Description|
 |----|----|----|
-|placement_name|[string](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The name of the ad placement.|
+|placement_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The name of the ad placement.|
 |size|[BannerSize](banner#bannersize)|The size of the banner ad.|
-|bottom|[boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The position of the banner ad (`false`: top, `true`: bottom).|
+|bottom|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The position of the banner ad (`false`: top, `true`: bottom).|
 
 <br>
 
@@ -97,13 +97,13 @@ This function operates asynchronously, which means that it does not immediately 
 
 **Triggers:**
 
-> [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm)
+> [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm)
 
 If the banner loaded successfully:
 
 |Key|Type|Description|
 |----|----|----|
-|type|[string](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The value `"ironsource_banner_loaded"`|
+|type|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The value `"ironsource_banner_loaded"`|
 
 <br>
 
@@ -111,7 +111,7 @@ If the banner was clicked:
 
 |Key|Type|Description|
 |----|----|----|
-|type|[string](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The value `"ironsource_banner_clicked"`|
+|type|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The value `"ironsource_banner_clicked"`|
 
 <br>
 
@@ -119,7 +119,7 @@ If the banner was presented:
 
 |Key|Type|Description|
 |----|----|----|
-|type|[string](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The value `"ironsource_banner_presented"`|
+|type|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The value `"ironsource_banner_presented"`|
 
 <br>
 
@@ -127,7 +127,7 @@ If the banner was dismissed:
 
 |Key|Type|Description|
 |----|----|----|
-|type|[string](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The value `"ironsource_banner_dismissed"`|
+|type|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The value `"ironsource_banner_dismissed"`|
 
 <br>
 
@@ -135,7 +135,7 @@ If the application was left due to banner interaction:
 
 |Key|Type|Description|
 |----|----|----|
-|type|[string](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The value `"ironsource_banner_left_application"`|
+|type|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The value `"ironsource_banner_left_application"`|
 
 <br>
 
@@ -143,8 +143,8 @@ If the banner failed to load:
 
 |Key|Type|Description|
 |----|----|----|
-|type|[string](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The value `"ironsource_banner_load_failed"`|
-|error|[string](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The error message.|
+|type|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The value `"ironsource_banner_load_failed"`|
+|error|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The error message.|
 
 <br>
 
@@ -162,13 +162,13 @@ Moves the banner ad to the top or bottom of the screen based on the input value.
 
 **Syntax:**
 
-> ```
+> ```gml
 > ironsource_banner_move(bottom)
 > ```
 
 |Argument|Type|Description|
 |----|----|----|
-|bottom|[boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)|The position of the banner ad (`false`: top, `true`: bottom).|
+|bottom|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The position of the banner ad (`false`: top, `true`: bottom).|
 
 <br>
 
@@ -192,7 +192,7 @@ Makes the banner ad visible if it exists.
 
 **Syntax:**
 
-> ```
+> ```gml
 > ironsource_banner_show()
 > ```
 
@@ -218,7 +218,7 @@ Hides the banner ad if it exists.
 
 **Syntax:**
 
-> ```
+> ```gml
 > ironsource_banner_hide()
 > ```
 
@@ -244,7 +244,7 @@ Removes and destroys the banner ad and its layout if they exist.
 
 **Syntax:**
 
-> ```
+> ```gml
 > ironsource_banner_remove()
 > ```
 
@@ -270,7 +270,7 @@ Returns the width of the banner ad.
 
 **Syntax:**
 
-> ```
+> ```gml
 > ironsource_banner_get_width()
 > ```
 
@@ -278,7 +278,7 @@ Returns the width of the banner ad.
 
 **Returns:**
 
-> [real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -296,7 +296,7 @@ Returns the height of the banner ad.
 
 **Syntax:**
 
-> ```
+> ```gml
 > ironsource_banner_get_height()
 > ```
 
@@ -304,7 +304,7 @@ Returns the height of the banner ad.
 
 **Returns:**
 
-> [real](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 

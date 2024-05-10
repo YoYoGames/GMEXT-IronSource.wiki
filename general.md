@@ -25,7 +25,7 @@ This function initialises the ironSource SDK with the app key. This app key shou
 
 **Syntax:**
 
-> ```
+> ```gml
 > ironsource_init()
 > ```
 
@@ -51,7 +51,7 @@ This function validates the ironSource integration. It helps to ensure that the 
 
 **Syntax:**
 
-> ```
+> ```gml
 > ironsource_validate_integration()
 > ```
 
