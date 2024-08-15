@@ -24,15 +24,19 @@ This module offers a collection of functions designed to address specific tasks 
 
 This function initialises the ironSource SDK for the Interstitial ad unit.
 
-This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
+This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
 
 <br>
 
 **Syntax:**
 
-> ```
+> ```gml
 > ironsource_interstitial_init()
 > ```
+
+<br>
+
+ <br>
 
 <br>
 
@@ -44,11 +48,11 @@ This function operates asynchronously, which means that it does not immediately 
 
 **Triggers:**
 
-> [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm)
+> [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm)
 
 |Key|Type|Description|
 |----|----|----|
-|type|[string](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The value `"ironsource_interstitial_init"`|
+|type|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The value `"ironsource_interstitial_init"`|
 
 <br>
 
@@ -62,15 +66,19 @@ This function operates asynchronously, which means that it does not immediately 
 
 Loads an interstitial ad.
 
-This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
+This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
 
 <br>
 
 **Syntax:**
 
-> ```
+> ```gml
 > ironsource_interstitial_load()
 > ```
+
+<br>
+
+ <br>
 
 <br>
 
@@ -82,13 +90,13 @@ This function operates asynchronously, which means that it does not immediately 
 
 **Triggers:**
 
-> [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm)
+> [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm)
 
 If the interstitial loaded successfully:
 
 |Key|Type|Description|
 |----|----|----|
-|type|[string](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The value `"ironsource_interstitial_ready"`|
+|type|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The value `"ironsource_interstitial_ready"`|
 
 <br>
 
@@ -96,8 +104,8 @@ If the interstitial failed to load
 
 |Key|Type|Description|
 |----|----|----|
-|type|[string](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The value `"ironsource_interstitial_load_failed"`|
-|error|[string](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The error message.|
+|type|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The value `"ironsource_interstitial_load_failed"`|
+|error|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The error message.|
 
 <br>
 
@@ -115,19 +123,23 @@ Checks if the interstitial ad for the specified placement is capped.
 
 **Syntax:**
 
-> ```
+> ```gml
 > ironsource_interstitial_is_capped(placement_name)
 > ```
 
 |Argument|Type|Description|
 |----|----|----|
-|placement_name|[string](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The name of the ad placement.|
+|placement_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The name of the ad placement.|
+
+<br>
+
+ <br>
 
 <br>
 
 **Returns:**
 
-> [boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -141,19 +153,23 @@ Checks if the interstitial ad for the specified placement is capped.
 
 Shows the interstitial ad for the specified placement if it is ready.
 
-This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
+This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
 
 <br>
 
 **Syntax:**
 
-> ```
+> ```gml
 > ironsource_interstitial_show(placement_name)
 > ```
 
 |Argument|Type|Description|
 |----|----|----|
-|placement_name|[string](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The name of the ad placement.|
+|placement_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The name of the ad placement.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -165,13 +181,13 @@ This function operates asynchronously, which means that it does not immediately 
 
 **Triggers:**
 
-> [Social Async Event](https://manual-en.yoyogames.com/The_Asset_Editors/Object_Properties/Async_Events/Social.htm)
+> [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm)
 
 If the interstitial showed successfully:
 
 |Key|Type|Description|
 |----|----|----|
-|type|[string](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The value `"ironsource_interstitial_show_succeeded"`|
+|type|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The value `"ironsource_interstitial_show_succeeded"`|
 
 <br>
 
@@ -179,7 +195,7 @@ If the interstitial failed to show:
 
 |Key|Type|Description|
 |----|----|----|
-|type|[string](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The value `"ironsource_interstitial_show_failed"`|
+|type|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The value `"ironsource_interstitial_show_failed"`|
 
 <br>
 
@@ -187,7 +203,7 @@ If the interstitial was clicked:
 
 |Key|Type|Description|
 |----|----|----|
-|type|[string](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The value `"ironsource_interstitial_clicked"`|
+|type|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The value `"ironsource_interstitial_clicked"`|
 
 <br>
 
@@ -195,7 +211,7 @@ If the interstitial was opened:
 
 |Key|Type|Description|
 |----|----|----|
-|type|[string](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The value `"ironsource_interstitial_opened"`|
+|type|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The value `"ironsource_interstitial_opened"`|
 
 <br>
 
@@ -203,7 +219,7 @@ If the interstitial was closed:
 
 |Key|Type|Description|
 |----|----|----|
-|type|[string](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The value `"ironsource_interstitial_closed"`|
+|type|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The value `"ironsource_interstitial_closed"`|
 
 <br>
 
@@ -221,15 +237,19 @@ Checks if the interstitial ad is ready to be shown.
 
 **Syntax:**
 
-> ```
+> ```gml
 > ironsource_interstitial_is_ready()
 > ```
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
-> [boolean](https://manual.yoyogames.com/GameMaker_Language/GML_Overview/Data_Types.htm)
+> [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
