@@ -8,10 +8,10 @@ This module contains all functions that handle managing offerwall ads.
 
 This module offers a collection of functions designed to address specific tasks and provide utilities for various purposes. Explore the available functions to make the most of the functionalities provided by this module.
 
-* [ironsource_offerwall_init](offerwall#ironsource_offerwall_init)
-* [ironsource_offerwall_get_credits](offerwall#ironsource_offerwall_get_credits)
-* [ironsource_offerwall_show](offerwall#ironsource_offerwall_show)
-* [ironsource_offerwall_set_client_side_callbacks](offerwall#ironsource_offerwall_set_client_side_callbacks)
+* [~~ironsource_offerwall_init~~ :no_entry:](offerwall#ironsource_offerwall_init)
+* [~~ironsource_offerwall_get_credits~~ :no_entry:](offerwall#ironsource_offerwall_get_credits)
+* [~~ironsource_offerwall_show~~ :no_entry:](offerwall#ironsource_offerwall_show)
+* [~~ironsource_offerwall_set_client_side_callbacks~~ :no_entry:](offerwall#ironsource_offerwall_set_client_side_callbacks)
 
 <br>
 
@@ -20,6 +20,8 @@ This module offers a collection of functions designed to address specific tasks 
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # ironsource_offerwall_init
+
+> :no_entry: This function was **deprecated** with version 1.0.2.
 
 This function initialises the ironSource SDK for the Offerwall ad unit.
 
@@ -32,6 +34,10 @@ This function operates asynchronously, which means that it does not immediately 
 > ```gml
 > ironsource_offerwall_init()
 > ```
+
+<br>
+
+ <br>
 
 <br>
 
@@ -58,7 +64,13 @@ Triggered when there is a change in the Offerwall availability status.
 |Key|Type|Description|
 |----|----|----|
 |type|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The value `"ironsource_offerwall_availability_changed"`|
-|available|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The value will change to `true` when Offerwall is available.<br>You can then show the offerwall by calling [ironsource_offerwall_show](offerwall#ironsource_offerwall_show).|
+|available|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The value will change to `true` when Offerwall is available.<br>You can then show the offerwall by calling [~~ironsource_offerwall_show~~ :no_entry:](offerwall#ironsource_offerwall_show).|
+
+<br>
+
+**Versioning:**
+
+* `1.0.2` - :no_entry: This function was **deprecated**.
 
 <br>
 
@@ -69,6 +81,8 @@ Triggered when there is a change in the Offerwall availability status.
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # ironsource_offerwall_get_credits
+
+> :no_entry: This function was **deprecated** with version 1.0.2.
 
 Call this function to check if the Steam API was correctly initialised.
 
@@ -81,6 +95,10 @@ This function operates asynchronously, which means that it does not immediately 
 > ```gml
 > ironsource_offerwall_get_credits()
 > ```
+
+<br>
+
+ <br>
 
 <br>
 
@@ -105,11 +123,17 @@ Triggered when the function call succeeds
 
 <br>
 
-Triggered when the method [ironsource_offerwall_get_credits](offerwall#ironsource_offerwall_get_credits) fails to retrieve the user's credit balance info.
+Triggered when the method [~~ironsource_offerwall_get_credits~~ :no_entry:](offerwall#ironsource_offerwall_get_credits) fails to retrieve the user's credit balance info.
 
 |Key|Type|Description|
 |----|----|----|
 |type|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The value `"ironsource_offerwall_credits_failed"`|
+
+<br>
+
+**Versioning:**
+
+* `1.0.2` - :no_entry: This function was **deprecated**.
 
 <br>
 
@@ -120,6 +144,8 @@ Triggered when the method [ironsource_offerwall_get_credits](offerwall#ironsourc
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # ironsource_offerwall_show
+
+> :no_entry: This function was **deprecated** with version 1.0.2.
 
 Shows the Offerwall to the user if it's currently available.
 
@@ -132,6 +158,10 @@ This function operates asynchronously, which means that it does not immediately 
 > ```gml
 > ironsource_offerwall_show()
 > ```
+
+<br>
+
+ <br>
 
 <br>
 
@@ -153,7 +183,7 @@ Triggered when the Offerwall successfully loads for the user.
 
 <br>
 
-Triggered when the method [ironsource_offerwall_show](offerwall#ironsource_offerwall_show) is called and the OfferWall fails to load.
+Triggered when the method [~~ironsource_offerwall_show~~ :no_entry:](offerwall#ironsource_offerwall_show) is called and the OfferWall fails to load.
 
 |Key|Type|Description|
 |----|----|----|
@@ -170,6 +200,12 @@ Triggered when the user is about to return to the application after closing the 
 
 <br>
 
+**Versioning:**
+
+* `1.0.2` - :no_entry: This function was **deprecated**.
+
+<br>
+
 <br>
 
 ---
@@ -177,6 +213,8 @@ Triggered when the user is about to return to the application after closing the 
 <p align="right"><a href="#top">Back To Top</a></p>
 
 # ironsource_offerwall_set_client_side_callbacks
+
+> :no_entry: This function was **deprecated** with version 1.0.2.
 
 Call this function to check if the Steam API was correctly initialised.
 
@@ -190,9 +228,19 @@ Call this function to check if the Steam API was correctly initialised.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
+
+<br>
+
+**Versioning:**
+
+* `1.0.2` - :no_entry: This function was **deprecated**.
 
 <br>
 

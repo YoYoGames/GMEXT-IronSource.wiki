@@ -45,6 +45,10 @@ This function operates asynchronously, which means that it does not immediately 
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -86,6 +90,10 @@ This function operates asynchronously, which means that it does not immediately 
 |placement_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The name of the ad placement.|
 |size|[BannerSize](banner#bannersize)|The size of the banner ad.|
 |bottom|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The position of the banner ad (`false`: top, `true`: bottom).|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -172,6 +180,10 @@ Moves the banner ad to the top or bottom of the screen based on the input value.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -195,6 +207,10 @@ Makes the banner ad visible if it exists.
 > ```gml
 > ironsource_banner_show()
 > ```
+
+<br>
+
+ <br>
 
 <br>
 
@@ -224,6 +240,10 @@ Hides the banner ad if it exists.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -247,6 +267,10 @@ Removes and destroys the banner ad and its layout if they exist.
 > ```gml
 > ironsource_banner_remove()
 > ```
+
+<br>
+
+ <br>
 
 <br>
 
@@ -276,6 +300,10 @@ Returns the width of the banner ad.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -299,6 +327,10 @@ Returns the height of the banner ad.
 > ```gml
 > ironsource_banner_get_height()
 > ```
+
+<br>
+
+ <br>
 
 <br>
 

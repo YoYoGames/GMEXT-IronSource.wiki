@@ -36,6 +36,10 @@ This function operates asynchronously, which means that it does not immediately 
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -82,6 +86,10 @@ This function operates asynchronously, which means that it does not immediately 
 > ```gml
 > ironsource_rewarded_video_load()
 > ```
+
+<br>
+
+ <br>
 
 <br>
 
@@ -135,6 +143,10 @@ This function operates asynchronously, which means that it does not immediately 
 |Argument|Type|Description|
 |----|----|----|
 |placement_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The name of the ad placement.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -210,6 +222,10 @@ Checks if the rewarded video ad is available to be shown.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -237,6 +253,10 @@ Checks if the rewarded video ad for the specified placement is capped.
 |Argument|Type|Description|
 |----|----|----|
 |placement_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|- The name of the ad placement.|
+
+<br>
+
+ <br>
 
 <br>
 

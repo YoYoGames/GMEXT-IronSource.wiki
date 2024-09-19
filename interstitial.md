@@ -36,6 +36,10 @@ This function operates asynchronously, which means that it does not immediately 
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > N/A
@@ -71,6 +75,10 @@ This function operates asynchronously, which means that it does not immediately 
 > ```gml
 > ironsource_interstitial_load()
 > ```
+
+<br>
+
+ <br>
 
 <br>
 
@@ -125,6 +133,10 @@ Checks if the interstitial ad for the specified placement is capped.
 
 <br>
 
+ <br>
+
+<br>
+
 **Returns:**
 
 > [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
@@ -154,6 +166,10 @@ This function operates asynchronously, which means that it does not immediately 
 |Argument|Type|Description|
 |----|----|----|
 |placement_name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The name of the ad placement.|
+
+<br>
+
+ <br>
 
 <br>
 
@@ -224,6 +240,10 @@ Checks if the interstitial ad is ready to be shown.
 > ```gml
 > ironsource_interstitial_is_ready()
 > ```
+
+<br>
+
+ <br>
 
 <br>
 
