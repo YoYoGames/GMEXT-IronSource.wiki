@@ -6,3 +6,4 @@
  * [Interstitial](interstitial)
  * [Rewarded Video](rewarded)
  * [Offerwall](offerwall)
+ * [Regulation](regulation)
