@@ -13,6 +13,7 @@ There are a great number of different functions related to the ironSource API. W
 * [Interstitial](interstitial)
 * [Rewarded Video](rewarded)
 * [Offerwall](offerwall)
+* [Regulation](regulation)
 
 <br>
 
